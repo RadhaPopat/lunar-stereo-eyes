@@ -1,5 +1,8 @@
 data/
 original/
 docs/
-*.png
+outputs/
 *.zip
+*.npy
+*.png
+!labels/*.png
